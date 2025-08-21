@@ -1,0 +1,5 @@
+name: CrackshotDouble
+version: '1.0.0'
+main: dselon.crackshotdouble.CrackshotDouble
+authors: [ DSelon ]
+description: Minecraft Crackshot addon plugin.
